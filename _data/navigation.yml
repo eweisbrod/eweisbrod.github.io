@@ -3,15 +3,12 @@ main:
 
   - title: "CV"
     url: /cv/
-    
-  - title: "Publications"
-    url: /publications/
 
   - title: "Talks"
-    url: /talks/    
+    url: /talks/
     
   - title: "Coding Examples"
-    url: https://github.com/eweisbrod/example-project
+    url: https://eweisbrod.github.io/example-project/
         
 
     
