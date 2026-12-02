@@ -51,6 +51,7 @@ LOCATION_COORDS = {
     "Columbia, Missouri": (38.9517, -92.3341),
     "Tucson, Arizona": (32.2226, -110.9747),
     "San Francisco, California": (37.7749, -122.4194),
+    "Brasília, Brazil": (-15.7939, -47.8828),
 }
 
 def extract_location_from_md(filepath):
